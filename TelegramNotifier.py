@@ -2,7 +2,7 @@ import urllib
 from urllib.request import urlopen
 
 
-def notifyDimChig(text):
+def notifyOwner(text):
     #sends a TELEGRAM message to me when training is finished!
     text = text.replace(" ","+")
     bot_id = "xxxxxxx:yyyyyyyyyyyyyyyyyyyyyyyyy"

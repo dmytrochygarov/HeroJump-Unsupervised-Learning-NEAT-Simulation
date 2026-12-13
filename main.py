@@ -10,7 +10,7 @@ import os.path
 import neat
 import matplotlib.pyplot as plt
 import pickle as pkl
-from TelegramNotifier import notifyDimChig
+from TelegramNotifier import notifyOwner
 
 SCORE_MAX = 15000
 EPOCHS = 10000
@@ -564,7 +564,7 @@ def runProgram(config_pass):
             pkl.dump(winner, f)
             f.close()
 
-        notifyDimChig("Finished Training! Reached max score *" + str(max_score) + "* at gen *" + str(generation) + "*! Model saved to *" + str(model_path) + "*")
+        notifyOwner("Finished Training! Reached max score *" + str(max_score) + "* at gen *" + str(generation) + "*! Model saved to *" + str(model_path) + "*")
     else:
         with open(model_path, "rb") as f:
             genome = pkl.load(f)
